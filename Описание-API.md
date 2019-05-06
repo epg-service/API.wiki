@@ -3,29 +3,35 @@
 
 Файл предназначен для получения ссылок на расписания заказанных каналов. Предоставляет сведения о заказанном списке каналов, дате последних изменений на канале определенной недели.
 Запрос индексного файла производиться по ссылке:
-<pre><code>http://xmldata.epgservice.ru/EPGService/hs/xmldata/[ID_клиента]/index</code></pre>
+`http://xmldata.epgservice.ru/EPGService/hs/xmldata/[ID_клиента]/index`
 
 Файл содержит:
-* Список каналов заказчика,
-* Даты обновления программы каналов <pre><code><update></code></pre> ,
-* Ссылку на географию (зона вещания канала) <pre><code><geo-data></code></pre>,
-* Ссылки на полные расписания каналов на определенную неделю <pre><code><href></code></pre>:
-* Неделя расписания <pre><code><week></code></pre>
-* Ссылку на логотип канала <pre><code><icon src></code></pre>
 
-Пример:
+`* Список каналов заказчика,`
 
-<pre><code><geo-data>http://xmldata.epgservice.ru/EPGService/hs/xmldata/[ID_клиента]/geodata/000000066</geo-data></code></pre>
+`* Даты обновления программы каналов <update>,`
 
-<pre><code><broadcast-city></code></pre>
+`* Ссылку на географию (зона вещания канала)<geo-data>,`
 
-<pre><code><city id="0000204">Ростов-на-Дону</city></code></pre>
+`* Ссылки на полные расписания каналов на определенную неделю <href>:`
 
-<pre><code><city id="0000238">Таганрог</city></code></pre>
+`* Неделя расписания <week>`
 
-<pre><code><city id="0000249">Тула</city></code></pre>
+`* Ссылку на логотип канала <icon src>`
 
-<pre><code></broadcast-city></code></pre>
+**Пример:**
+
+`<geo-data>http://xmldata.epgservice.ru/EPGService/hs/xmldata/[ID_клиента]/geodata/000000066</geo-data>`
+
+`<broadcast-city></code></pre>`
+
+`<city id="0000204">Ростов-на-Дону</city>`
+
+`<city id="0000238">Таганрог</city>`
+
+`<city id="0000249">Тула</city>`
+
+`</broadcast-city>`
 
 
 
@@ -37,7 +43,7 @@
 Расписание телеканала доступно через GET запрос:
 <pre><code>http://xmldata.epgservice.ru/EPGService/hs/xmldata/[ID_клиента]/file/[ID_канала]</code></pre>
 
-Пример:
+**Пример:**
 
 <pre><code>http://xmldata.epgservice.ru/EPGService/hs/xmldata/OPERATOR/file/000000452</code></pre>
 
@@ -51,19 +57,19 @@
 ## География (зона вещания канала).
 
 
-Пример:
+**Пример:**
 
-<pre><code><geo-data>http://xmldata.epgservice.ru/EPGService/hs/xmldata/[ID_клиента]/geodata/000000066</geo-data></code></pre>
+`<geo-data>http://xmldata.epgservice.ru/EPGService/hs/xmldata/[ID_клиента]/geodata/000000066</geo-data>`
 
-<pre><code><broadcast-city></code></pre>
+`<broadcast-city>`
 
-<pre><code><city id="0000204">Ростов-на-Дону</city></code></pre>
+`<city id="0000204">Ростов-на-Дону</city>`
 
-<pre><code><city id="0000238">Таганрог</city></code></pre>
+`<city id="0000238">Таганрог</city>`
 
-<pre><code><city id="0000249">Тула</city></code></pre>
+`<city id="0000249">Тула</city>`
 
-<pre><code></broadcast-city></code></pre>
+`</broadcast-city>`
 
 Запись свидетельствует о городах, в которых доступен канал.
 В данном примере указано, что канал с id 000000066 доступен в городах: Ростов-на-Дону, Таганрог, Тула.
