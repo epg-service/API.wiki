@@ -14,8 +14,8 @@
 Ссылку на логотип канала <icon src>
 Пример:
 
-`<geo-data>http://xmldata.epgservice.ru/EPGService/hs/xmldata/[ID_клиента]/geodata/000000066</geo-data>`
-`<broadcast-city>
+`<geo-data>http://xmldata.epgservice.ru/EPGService/hs/xmldata/[ID_клиента]/geodata/000000066</geo-data>
+<broadcast-city>
 <city id="0000204">Ростов-на-Дону</city>
 <city id="0000238">Таганрог</city>
 <city id="0000249">Тула</city>
