@@ -1,5 +1,5 @@
 
-Индексный файл для машинного чтения.
+## Индексный файл для машинного чтения.
 
 Файл предназначен для получения ссылок на расписания заказанных каналов. Предоставляет сведения о заказанном списке каналов, дате последних изменений на канале определенной недели.
 Запрос индексного файла производиться по ссылке:
@@ -15,25 +15,25 @@
 
 Пример:
 
-<pre><code><geo-data>http://xmldata.epgservice.ru/EPGService/hs/xmldata/[ID_клиента]/geodata/000000066</geo-data>
+<pre><code><geo-data>http://xmldata.epgservice.ru/EPGService/hs/xmldata/[ID_клиента]/geodata/000000066</geo-data></code></pre>
 
-<broadcast-city>
+<pre><code><broadcast-city></code></pre>
 
-<city id="0000204">Ростов-на-Дону</city>
+<pre><code><city id="0000204">Ростов-на-Дону</city></code></pre>
 
-<city id="0000238">Таганрог</city>
+<pre><code><city id="0000238">Таганрог</city></code></pre>
 
-<city id="0000249">Тула</city>
+<pre><code><city id="0000249">Тула</city></code></pre>
 
-</broadcast-city>
-</code></pre>
+<pre><code></broadcast-city></code></pre>
 
 
-ВАЖНО! В файле может быть несколько блоков для одного канала. По одному блоку на каждую неделю расписания.
+
+**ВАЖНО! В файле может быть несколько блоков для одного канала. По одному блоку на каждую неделю расписания.**
 Наглядная версия индексного файла со списком каналов и ссылкой на ТВ контента канала
 <pre><code>http://xmldata.epgservice.ru/EPGService/hs/xmldata/[ID_клиента]/indexhtml</code></pre>
 
-Получение расписания канала без использования индексного файла
+## Получение расписания канала без использования индексного файла
 Расписание телеканала доступно через GET запрос:
 <pre><code>http://xmldata.epgservice.ru/EPGService/hs/xmldata/[ID_клиента]/file/[ID_канала]</code></pre>
 
@@ -48,7 +48,7 @@
 <pre><code>http://xmldata.epgservice.ru/EPGService/hs/xmldata/[ID_клиента]/file/[id канала]?week=yyyy-mm-dd</code></pre>
 (где dd - день, mm- месяц, yyyy – год).`
 
-География (зона вещания канала).
+## География (зона вещания канала).
 
 
 Пример:
